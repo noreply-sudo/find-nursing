@@ -1,5 +1,7 @@
 # FIND · Foundation for Indian Nursing Development
 
+Live at **https://find-india.org**
+
 The website for FIND's **Programmes & Partnerships Dossier, 2027 edition**: a single, fast, dependency-free page that presents what FIND will do (events, learning, health camps, careers, recognition, voice and wellbeing), how partners can support it, how the trust will be governed, and the plan for its first years.
 
 ## What's here
@@ -33,7 +35,7 @@ No build step, no frameworks, no external requests: open `index.html` in a brows
 3. Under **Build and deployment**, choose **Deploy from a branch**, then **main** and **/ (root)**, and save.
 4. The site appears at `https://<your-account>.github.io/<repository>/` within a minute or two.
 
-For a custom domain, add it under **Settings → Pages → Custom domain** and follow GitHub's DNS instructions.
+The custom domain `find-india.org` is set by the `CNAME` file in this repository. Its DNS (at GoDaddy) points the apex domain to GitHub Pages with four A records (185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153) and `www` to `noreply-sudo.github.io` with a CNAME record.
 
 ## Accessibility and performance
 
